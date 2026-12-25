@@ -1,0 +1,5 @@
+# Core dependencies installed via: uv add -r requirements.txt
+httpx
+pydantic
+pydantic-settings
+python-dotenv
